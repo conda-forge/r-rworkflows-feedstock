@@ -3,7 +3,7 @@
 
 package:
   name: r-rworkflows
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3bd1ff7639d1b3fbb041c8b52d019d487b5fc0bc3178f5ff8a0801d250c02a49
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
